@@ -9,19 +9,14 @@ This is a minimal reproduction case for a bug in Payload CMS where using `$exist
 npm install
 ```
 
-2. Set up environment variables:
-```bash
-cp .env.example .env
-```
-
-3. Start MongoDB using Docker:
+2. Start MongoDB using Docker:
 ```bash
 npm run up
 ```
 
 This will start a MongoDB container using Docker Compose. The database will be available at `mongodb://localhost:27017/payload-exists-error`.
 
-4. Run the reproduction script:
+3. Run the reproduction script:
 ```bash
 npm run reproduce
 ```
