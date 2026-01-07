@@ -1,0 +1,31 @@
+{
+  "name": "payload-exists-error-reproduction",
+  "version": "1.0.0",
+  "description": "Minimal reproduction for Payload CMS $exists: true array query bug",
+  "main": "index.js",
+  "scripts": {
+    "dev": "payload dev",
+    "build": "payload build",
+    "start": "payload start",
+    "reproduce": "tsx reproduce.ts",
+    "up": "docker-compose up -d",
+    "down": "docker-compose down",
+    "db:up": "docker-compose up -d",
+    "db:down": "docker-compose down",
+    "db:logs": "docker-compose logs -f mongodb"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "payload": "^3.0.0",
+    "@payloadcms/db-mongodb": "3.66.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}
+
